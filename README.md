@@ -87,3 +87,7 @@ They use an empty page under WhatsApp's address and do what WhatsApp's page does
 file, answer Back, show a QR code, lose the link, go to the background and crash. One test opens WhatsApp's real
 login page on a narrow screen, so it needs the internet. The debug build is a second app beside the release build,
 so the tests never touch a linked account.
+
+## License
+
+MIT ([LICENSE](LICENSE)). It covers the code in this folder, not WhatsApp's page, which stays WhatsApp's own.
