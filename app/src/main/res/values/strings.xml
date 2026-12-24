@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chatline</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_files">Saved files</string>
+    <string name="channel_connection">Connection</string>
+    <string name="connected">Waiting for messages from WhatsApp</string>
+    <string name="not_linked">Not linked to WhatsApp</string>
+    <string name="link_again">New messages don\'t arrive. Tap to link again.</string>
+    <string name="reload">Reload the page</string>
+    <string name="saved">Saved in Downloads</string>
+    <string name="not_saved">The file couldn\'t be saved</string>
+    <string name="no_app">No app on this phone can open that</string>
+    <string name="old_webview">Chatline needs a newer “Android System WebView”. Update it in the Play Store, then open Chatline again.</string>
+</resources>
